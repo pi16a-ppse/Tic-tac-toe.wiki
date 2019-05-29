@@ -17,4 +17,4 @@ ok
 
 # Лаба 6
 
-* DocBook.html сгенерирован по <book>, а в DocBook.xml корневой тег <article>
+* DocBook.html сгенерирован по &lt;book&gt;, а в DocBook.xml корневой тег &lt;article&gt;
